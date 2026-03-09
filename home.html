@@ -1,13 +1,175 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home</title>
-    <link rel="stylesheet" href="home.css">
-    
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agrega Rural - Home</title>
+  <link rel="stylesheet" href="home.css" />
 </head>
 <body>
+  <header class="top-header">
+    <div class="logo-area">
+      <div class="logo-icon">
+        <img src="img/Gemini_Generated_Image_g3mhsmg3mhsmg3mh 1.jpg" alt="Logo Agrega Rural">
+      </div>
+      <span class="logo-text">AGREGA RURAL</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#">HOME</a>
+      <a href="#">SOBRE NÓS</a>
+      <a href="#">PRODUTOS</a>
+      <a href="#">CONTATO</a>
+    </nav>
+
+    <div class="user-avatar">
+      <img src="img/usuario.png" alt="Usuário">
+    </div>
+  </header>
+
+  <section class="shortcut-bar">
+    <a href="#" class="shortcut-item">
+      <img src="img/painel.png" alt="Painel" class="shortcut-icon">
+      <span>Painel</span>
+    </a>
+
+    <a href="#" class="shortcut-item">
+      <img src="img/novo-pedido.png" alt="Novo Pedido" class="shortcut-icon">
+      <span>Novo Pedido</span>
+    </a>
+
+    <a href="#" class="shortcut-item">
+      <img src="img/meus-pedidos.png" alt="Meus pedidos" class="shortcut-icon">
+      <span>Meus pedidos</span>
+    </a>
+
+    <a href="#" class="shortcut-item">
+      <img src="img/cooperativa.png" alt="Minha Cooperativa" class="shortcut-icon">
+      <span>Minha Cooperativa</span>
+    </a>
+
+    <a href="#" class="shortcut-item">
+      <img src="img/configuracoes.png" alt="Configurações" class="shortcut-icon-config">
+      <span>Configurações</span>
+    </a>
+  </section>
+
+  <main class="container">
+    <section class="welcome-section">
+      <h1>BEM VINDO, Murilo Gomes!</h1>
+      <p>Cooperativa PedroCoop LTDA</p>
+    </section>
+
+    <section class="summary-cards">
+      <div class="card status-card warning">
+        <div class="card-left">
+          <div class="card-icon">
+            <img src="img/alerta.png" alt="Alerta">
+          </div>
+          <div class="card-info">
+            <span>Pedidos em andamento:</span>
+          </div>
+        </div>
+        <div class="card-number">0</div>
+      </div>
+
+      <div class="card status-card success">
+        <div class="card-left">
+          <div class="card-icon">
+            <img src="img/check.png" alt="Concluído">
+          </div>
+          <div class="card-info">
+            <span>Lotes Prontos:</span>
+          </div>
+        </div>
+        <div class="card-number">0</div>
+      </div>
+
+      <div class="card status-card delivery">
+        <div class="card-left">
+          <div class="card-icon">
+            <img src="img/truck.png" alt="Entregas">
+          </div>
+          <div class="card-info">
+            <span>Entregas Programadas:</span>
+          </div>
+        </div>
+        <div class="card-number">0</div>
+      </div>
+    </section>
+
+    <section class="activities-box">
+      <h2>Atividades Recentes</h2>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Produto</th>
+              <th>Quantidade</th>
+              <th>Data do pedido</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>9043</td>
+              <td>Ureia - 87%</td>
+              <td>30</td>
+              <td>06/08/2007</td>
+              <td class="status delivered">ENTREGUE</td>
+            </tr>
+            <tr>
+              <td>8043</td>
+              <td>Fertilizante Bromonschenkel</td>
+              <td>107</td>
+              <td>07/05/2017</td>
+              <td class="status scheduled">ENTREGA PROGRAMADA</td>
+            </tr>
+            <tr>
+              <td>9043</td>
+              <td>Ração Suínos - Rações Zardo</td>
+              <td>74</td>
+              <td>02/04/2025</td>
+              <td class="status progress">ANDAMENTO</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
     
+  </main>
+
+  <footer class="footer">
+    <div class="footer-column">
+      <h4>CONTATOS</h4>
+      <p>agregaruraloficial.com</p>
+      <p>(31)33334446</p>
+      <p>(27)999991999</p>
+      <p>agregarural@gmail.com</p>
+    </div>
+
+    <div class="footer-column">
+      <h4>LINKS</h4>
+      <a href="#">Home</a>
+      <a href="#">Produtos</a>
+      <a href="#">Sobre nós</a>
+      <a href="#">Contato</a>
+    </div>
+
+    <div class="footer-column suggestion-column">
+      <h4>SUGESTÕES</h4>
+      <div class="suggestion-box">
+        <input type="text" placeholder="" />
+        <button>
+          <img src="img/enviar.png" alt="Enviar">
+        </button>
+      </div>
+
+      
+    </div>
+  </footer>
 </body>
 </html>
